@@ -1,4 +1,4 @@
-# ML Compass — Feature Engineering Recommendation Tool
+# ML Compass: Feature Engineering Recommendation Tool
 
 A Streamlit application that analyzes classification datasets and recommends feature engineering transformations using pre-trained meta-models.
 
@@ -8,7 +8,7 @@ Upload a CSV dataset, select your target column, and ML Compass will:
 
 1. **Analyze** your dataset's statistical properties (column types, distributions, meta-features)
 2. **Recommend** preprocessing and feature engineering transformations ranked by predicted impact
-3. **Train** two LightGBM classifiers — a baseline model and an enhanced model with the recommended transformations applied
+3. **Train** two LightGBM classifiers: a baseline model and an enhanced model with the recommended transformations applied
 4. **Evaluate** both models on a held-out test set, comparing metrics like AUC, log loss, accuracy, and F1
 5. **Export** detailed HTML/Markdown/PDF reports summarizing the results
 
